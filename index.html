@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Cafe Help Line</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="title">Cyber Cafe Help Line</h1>
+    <div class="login-panel" id="loginPanel">
+        <h2>Admin Login</h2>
+        <input type="password" id="adminPassword" placeholder="Enter Password">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <div id="mainContent" style="display:none;">
+        <h2>Welcome</h2>
+        <p>We provide fast, secure, and reliable cyber services.</p>
+
+        <h3>Rate List</h3>
+        <table id="rateTable">
+            <tr><th>Service</th><th>Price</th></tr>
+            <tr><td><input value="Browsing"></td><td><input value="₹80/hour"></td></tr>
+            <tr><td><input value="Print (per page)"></td><td><input value="₹5/page"></td></tr>
+            <tr><td><input value="Scan"></td><td><input value="₹10 each"></td></tr>
+            <tr><td><input value="Lamination"></td><td><input value="₹20 each"></td></tr>
+        </table>
+        <button onclick="saveRateList()">Save</button>
+        <button onclick="resetRateList()">Reset</button>
+
+        <h3>Contact Us</h3>
+        <p>Phone: 7814903334</p>
+        <p>Email: jaidiyakingak47@gmail.com</p>
+    </div>
+
+    <div id="chatIcon" onclick="toggleChat()">💬</div>
+    <div id="chatPanel">
+        <div class="chat-header">Customer Support</div>
+        <div id="chatMessages"></div>
+        <input type="text" id="userMessage" placeholder="Type your message...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
